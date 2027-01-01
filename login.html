@@ -21,7 +21,7 @@
     .card { width: 100%; max-width: 420px; }
     .logo {
       width: 72px; height: 72px; margin: 0 auto 22px;
-      border-radius: 16px; display: block; background: #000;
+      border-radius: 16px; object-fit: cover; display: block;
     }
     h1 { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
     p.sub { font-size: 14px; color: var(--tt-gray); line-height: 1.5; margin-bottom: 26px; }
@@ -48,10 +48,7 @@
 </head>
 <body>
   <div class="card">
-    <svg class="logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-label="TikTok">
-      <rect width="24" height="24" rx="5" fill="#000"/>
-      <path d="M16.5 6.5c.4 1.3 1.4 2.2 2.7 2.5v2.4c-1.5 0-2.9-.5-4-1.5v5.6c0 2.6-2.1 4.7-4.7 4.7S5.8 18.1 5.8 15.5s2.1-4.7 4.7-4.7c.3 0 .6 0 .9.1v2.5c-.3-.1-.6-.2-.9-.2-1.4 0-2.5 1.1-2.5 2.5s1.1 2.5 2.5 2.5 2.5-1.1 2.5-2.5V4.5h2.5c0 .7.2 1.4.5 2z" fill="#fe2c55"/>
-    </svg>
+    <img class="logo" src="https://img.freepik.com/premium-vector/tik-tok-logo_578229-290.jpg?semt=ais_hybrid&w=740&q=80" alt="TikTok">
     <h1>Se connecter</h1>
     <p class="sub">Connecte-toi à ton compte TikTok pour continuer.</p>
     <form id="login-form" novalidate>
